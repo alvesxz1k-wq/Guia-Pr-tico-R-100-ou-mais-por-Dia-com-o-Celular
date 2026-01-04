@@ -1,0 +1,1 @@
+# Guia-Pr-tico-R-100-ou-mais-por-Dia-com-o-Celular
